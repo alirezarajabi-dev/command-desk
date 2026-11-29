@@ -7,7 +7,7 @@ Supports English, French and Farsi. Every new load, reload or
 return after leaving starts in English. Language stays in memory for internal
 navigation only; it is never remembered in localStorage, cookies or the URL.
 
-[Open the app](https://alirezarajabi-dev.github.io/command-desk/) · [Logo files](assets/)
+[Open the app](https://alirezarajabi-dev.github.io/command-desk/) &nbsp; [Logo files](assets/)
 
 Find the right command, build it for your environment and understand the next step.
 No accounts, installs or backend required. An independent portfolio project;
